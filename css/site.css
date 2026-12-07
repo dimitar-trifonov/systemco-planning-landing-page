@@ -365,11 +365,26 @@ p {
 }
 
 .anchor-grid a {
-  display: block;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
   padding: 1.05rem 1rem 1.05rem 0;
   color: var(--ink);
   text-decoration: none;
   border-top: 1px solid var(--rule);
+}
+
+.anchor-grid .strip-icon {
+  flex: 0 0 1.55rem;
+  width: 1.55rem;
+  height: 1.55rem;
+  color: var(--forest);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .anchor-grid a:first-child {
